@@ -34,8 +34,8 @@ verse_uno = \relative {
 
   \mark \markup {\box "Verse 1"}
 
-  fis,1.. |
-  e8 fis2 (|
+  fis,1 (|
+  fis4.) e8 fis8 (|
   fis4) r2 e'4. d8 [cis4] | 
   d1. |
 
