@@ -21,12 +21,7 @@ intro = \relative {
 
   \mark \markup { \box "Intro" }
 
-
-  R1*6 |
-  (fis,1. | 
-  fis4) r2 e'4. d8 [cis4] | 
-  d1. |
-  d2. a'4 e4 d4 | \break
+  R1*6 | \break
 
 }
 
@@ -34,15 +29,40 @@ verse_uno = \relative {
 
   \mark \markup {\box "Verse 1"}
 
+  (fis,1. | 
+  fis4) r2 e'4. d8 [cis4] | 
+  d1. |
+  d2. a'4 e4 d4 |
+
+
+
   fis,1 (|
-  fis4.) e8 fis8 (|
+  fis4.) e8 (|
   fis4) r2 e'4. d8 [cis4] | 
   d1. |
 
-  d2. \glissando e,4 (fis1)|
-  r4 e'4. d8 [cis4] | 
+
+  d1 \glissando e,4 fis4(|
+  fis1.) |
+  fis4 r2 e'4. d8 [cis4] | 
   d1. |
-    
+
+
+  d1 \glissando e,4 fis4(|
+  fis1.) |
+  fis4 r2 e'4. d8 [cis4] | 
+  d1. |
+
+  r2 | 
+
+  a
+
+  %{
+  d2. \glissando e,4 fis2(|
+  fis4) r2 e'4. d8 [cis4] | 
+  d1. |
+  %}
+
 }
 
 
