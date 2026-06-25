@@ -51,17 +51,29 @@ verse_uno = \relative {
   d1 \glissando e,4 fis4(|
   fis1.) |
   fis4 r2 e'4. d8 [cis4] | 
-  d1. |
+  d1. | 
 
-  r2 | 
+  R1. | \break
 
-  a
+}
 
-  %{
-  d2. \glissando e,4 fis2(|
-  fis4) r2 e'4. d8 [cis4] | 
-  d1. |
-  %}
+chorus_uno = \relative {
+
+  \mark \markup {\box "Chorus 1"}
+  
+  \repeat volta 2 {
+
+    a,8 a8 a8 a8 a8 a8 a8 a8 a8 a8 a8 a8 |
+    a8 a8 a8 a8 a8 a8 cis4. d4. |
+    %a8 a8 a8 a8 a8 a8 b4. cis4 e8 |
+    %a8 a8 a8 a8 a8 a8 d4. cis4 e8 |
+
+
+
+    fis,8 fis8 fis8 fis8 fis8 fis8 d'8 d8 d8 d8 d8 d8 |
+    fis,8 fis8 fis8 fis8 fis8 fis8 d'8 d8 d8 d8 d8 d8 |
+
+  }
 
 }
 
@@ -89,16 +101,7 @@ verse_uno = \relative {
 
       \intro
       \verse_uno
-      %\tr_chorus
-      %\tr_verse_due
-      %\tr_chorus_due
-      %\tr_special
-      %\tr_solo
-      %\tr_chorus_tre
-
-      %\key ees \major
-
-      %\tr_chorus_q
+      \chorus_uno
 
     }
 
